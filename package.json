@@ -1,0 +1,44 @@
+{
+  "name": "utm-lint",
+  "version": "1.0.0",
+  "description": "A linter for ad campaign names and tracking URLs that catches the casing and delimiter mismatches that split one traffic source into five inside GA4.",
+  "type": "module",
+  "bin": {
+    "utm-lint": "bin/utm-lint.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint:example": "node bin/utm-lint.js lint examples/campaigns.csv --rules utm.rules.example.json"
+  },
+  "keywords": [
+    "utm",
+    "ga4",
+    "google-analytics",
+    "campaign",
+    "naming-convention",
+    "linter",
+    "ad-ops",
+    "marketing",
+    "cli"
+  ],
+  "author": "Velkina (Ömer Can Nalbant, Baha Taşkın)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VelkinaStudio/utm-lint"
+  },
+  "homepage": "https://velkina.com",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "utm.rules.example.json",
+    "README.md",
+    "LICENSE"
+  ]
+}

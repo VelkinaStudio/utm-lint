@@ -1,0 +1,17 @@
+{
+  "delimiter": "_",
+  "casing": "lower",
+  "allowed": {
+    "source": ["google", "facebook", "instagram", "linkedin", "newsletter", "tiktok"],
+    "medium": ["cpc", "paid_social", "email", "organic_social", "display", "affiliate"]
+  },
+  "campaignTemplate": "{product}_{audience}_{quarter}",
+  "segments": {
+    "quarter": ["q1", "q2", "q3", "q4"]
+  },
+  "length": {
+    "min": 2,
+    "max": 60
+  },
+  "required": ["utm_source", "utm_medium", "utm_campaign"]
+}
